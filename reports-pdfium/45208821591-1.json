@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "run_id": "45208821591-1",
+  "run_url": "https://github.com/l4rzy/okular-backends-benchmark/actions/runs/45208821591",
+  "timestamp_utc": "2026-11-23T16:29:11.044092+00:00",
+  "mupdf_commit": "1be70c3af5ab2ebb58c86affb99606bc9c2f133b",
+  "pdfium_commit": "9faa704a10511654cf5e38e2285a61167cd65947",
+  "mupdf_package": null,
+  "plugins": {
+    "mupdfng": {
+      "sha256": "8f10f6c875d5e45ac0cecdd9301b9c0145ff18d939dd04944257b7a3c2afab38"
+    },
+    "pdfium": {
+      "sha256": "21c0d2b9aafdac911fb84a0f4af6029ef5ffaf604891fac365f00d216cef9064"
+    }
+  },
+  "plugin_builds": {
+    "mupdfng": {
+      "CMAKE_BUILD_TYPE": "Release",
+      "CMAKE_CXX_COMPILER": "/usr/sbin/clang++",
+      "DISABLE_WORKER_SANDBOX": "OFF",
+      "ENABLE_BUILD_TREE_WORKER": "ON",
+      "ENABLE_LTO": "ON",
+      "ENABLE_MU_DEBUG": "OFF",
+      "MUPDF_CJK_FALLBACK": "droidfull",
+      "MUPDF_OPTIMIZED_BUILD": "ON",
+      "USE_SYSTEM_MUPDF": "OFF"
+    },
+    "pdfium": {
+      "CMAKE_BUILD_TYPE": "Release",
+      "CMAKE_CXX_COMPILER": "/usr/sbin/clang++"
+    }
+  },
+  "pdfium_library_sha256": "63b70290e3e88eff6b236a4c87cb58461b4fe9fae56217314eeda31aff741479",
+  "cpu_model": "AMD EPYC 7763 64-Core Processor",
+  "machine": "x86_64",
+  "corpus_sha256": "3f7cbb69936a4067423beaffea2333fc7756f4288cd5a5f12cac647c7eedf862",
+  "configuration": {
+    "repeats": 30,
+    "pages": 20,
+    "width": 1200,
+    "seed": 1
+  },
+  "score": {
+    "n": 30,
+    "median": 0.7769301972547129,
+    "ci95": [
+      0.774250643751788,
+      0.780344470130924
+    ]
+  },
+  "documents": [
+    {
+      "id": "2609.00625v1",
+      "pages": 14,
+      "ratio_median": 0.9767297967183342,
+      "mupdf_median_ms": 2828.7787895,
+      "pdfium_median_ms": 2763.412821
+    },
+    {
+      "id": "2609.09123v1",
+      "pages": 24,
+      "ratio_median": 0.7618809176999857,
+      "mupdf_median_ms": 2904.8169235,
+      "pdfium_median_ms": 2205.284487
+    },
+    {
+      "id": "2610.26067v1",
+      "pages": 16,
+      "ratio_median": 0.8430329743807952,
+      "mupdf_median_ms": 3294.8335134999998,
+      "pdfium_median_ms": 2781.377347
+    },
+    {
+      "id": "2312.00752v2",
+      "pages": 36,
+      "ratio_median": 0.6341614988963857,
+      "mupdf_median_ms": 706.9218285,
+      "pdfium_median_ms": 448.344518
+    },
+    {
+      "id": "2307.03109v9",
+      "pages": 45,
+      "ratio_median": 0.7110963366732824,
+      "mupdf_median_ms": 644.6056390000001,
+      "pdfium_median_ms": 455.02883399999996
+    }
+  ],
+  "samples_file": "/__w/_temp/benchmark-run/pdfium-samples.jsonl"
+}

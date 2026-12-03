@@ -14,6 +14,7 @@ Median ratio = Poppler / MuPDF-NG rendering time; **above 1 favors MuPDF-NG**. O
 
 | Date | MuPDF-NG commit / package | Median ratio (95% interval) | Pairs/PDF | Report |
 |---|---|---:|---:|---|
+| 2026-12-03 | okular-mupdf-ng 0.6.6-1 | 2.266× (2.262–2.268) | 30 | [details](reports/package-2e397d039472b91b19a85eb986f8e149e06045ad36bf803d2163bcb3e1886f3f/47057018687-1/report.md) |
 | 2026-11-23 | [1be70c3af5ab](https://github.com/l4rzy/okular-mupdf-ng/commit/1be70c3af5ab2ebb58c86affb99606bc9c2f133b) | 2.282× (2.268–2.291) | 30 | [details](reports/1be70c3af5ab2ebb58c86affb99606bc9c2f133b/45213630750-1/report.md) |
 | 2026-11-23 | [1be70c3af5ab](https://github.com/l4rzy/okular-mupdf-ng/commit/1be70c3af5ab2ebb58c86affb99606bc9c2f133b) | 2.302× (2.294–2.307) | 30 | [details](reports/1be70c3af5ab2ebb58c86affb99606bc9c2f133b/45208821591-1/report.md) |
 | 2026-11-21 | okular-mupdf-ng 0.6.5-1 | 2.241× (2.235–2.246) | 30 | [details](reports/package-fcbeda5993cfa6b2d492f8169528b3763abd26438e624cd92557873534c8c093/44864767601-1/report.md) |

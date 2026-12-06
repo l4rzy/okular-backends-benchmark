@@ -9,6 +9,7 @@ Lines group runs by CPU, PDFium library, corpus, and workload. Intervals describ
 
 | Date | MuPDF-NG commit / package | PDFium commit | Median ratio (95% interval) | Repeats/PDF | Run |
 |---|---|---|---:|---:|---|
+| 2026-12-06 | okular-mupdf-ng 0.6.7-1 | [9faa704a1051](https://github.com/l4rzy/okular-backend-pdfium/commit/9faa704a10511654cf5e38e2285a61167cd65947) | 0.884× (0.882–0.886) | 30 | [details](https://github.com/l4rzy/okular-backends-benchmark/actions/runs/47619187263) |
 | 2026-12-03 | okular-mupdf-ng 0.6.6-1 | [9faa704a1051](https://github.com/l4rzy/okular-backend-pdfium/commit/9faa704a10511654cf5e38e2285a61167cd65947) | 0.879× (0.878–0.882) | 30 | [details](https://github.com/l4rzy/okular-backends-benchmark/actions/runs/47057018687) |
 | 2026-11-23 | [1be70c3af5ab](https://github.com/l4rzy/okular-mupdf-ng/commit/1be70c3af5ab2ebb58c86affb99606bc9c2f133b) | [9faa704a1051](https://github.com/l4rzy/okular-backend-pdfium/commit/9faa704a10511654cf5e38e2285a61167cd65947) | 0.920× (0.914–0.931) | 30 | [details](https://github.com/l4rzy/okular-backends-benchmark/actions/runs/45213630750) |
 | 2026-11-23 | [1be70c3af5ab](https://github.com/l4rzy/okular-mupdf-ng/commit/1be70c3af5ab2ebb58c86affb99606bc9c2f133b) | [9faa704a1051](https://github.com/l4rzy/okular-backend-pdfium/commit/9faa704a10511654cf5e38e2285a61167cd65947) | 0.777× (0.774–0.780) | 30 | [details](https://github.com/l4rzy/okular-backends-benchmark/actions/runs/45208821591) |
@@ -27,11 +28,11 @@ Ratios are medians of paired trial ratios. Times are median milliseconds.
 
 | PDF | Pages | PDFium / MuPDF-NG | MuPDF-NG render | PDFium render |
 |---|---:|---:|---:|---:|
-| 2609.00625v1 | 14 | 1.042× | 2113.797 | 2198.185 |
-| 2609.09123v1 | 24 | 0.945× | 1969.970 | 1862.672 |
-| 2610.26067v1 | 16 | 0.842× | 2547.408 | 2145.811 |
-| 2312.00752v2 | 36 | 0.742× | 476.000 | 353.014 |
-| 2307.03109v9 | 45 | 0.855× | 428.090 | 365.344 |
+| 2609.00625v1 | 14 | 1.048× | 2159.245 | 2266.581 |
+| 2609.09123v1 | 24 | 0.948× | 2001.425 | 1900.956 |
+| 2610.26067v1 | 16 | 0.848× | 2572.828 | 2184.019 |
+| 2312.00752v2 | 36 | 0.753× | 520.643 | 391.458 |
+| 2307.03109v9 | 45 | 0.848× | 469.276 | 397.584 |
 
-Latest run: [47057018687-1](https://github.com/l4rzy/okular-backends-benchmark/actions/runs/47057018687); PDFium library SHA-256 `1142a56ba73b59095b561a3e77748a7be9bf07fdf4b33cc1038b58e2f0c30120`.
+Latest run: [47619187263-1](https://github.com/l4rzy/okular-backends-benchmark/actions/runs/47619187263); PDFium library SHA-256 `1142a56ba73b59095b561a3e77748a7be9bf07fdf4b33cc1038b58e2f0c30120`.
 <!-- pdfium-latest:end -->

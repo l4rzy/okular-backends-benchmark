@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "run_id": "51744242687-1",
+  "run_url": "https://github.com/l4rzy/okular-backends-benchmark/actions/runs/51744242687",
+  "timestamp_utc": "2026-12-25T07:20:03.760242+00:00",
+  "mupdf_commit": null,
+  "pdfium_commit": "ef6b4a5407357e694cc03f0d6a17e57017d0e74f",
+  "mupdf_package": {
+    "name": "okular-mupdf-ng",
+    "version": "okular-mupdf-ng 0.7.0-1",
+    "plugin_sha256": "7d38b1c1bd26f177fa70bd3147068c4df811bfe15f98e0dc62d02ea5fa5e0367"
+  },
+  "plugins": {
+    "mupdfng": {
+      "sha256": "7d38b1c1bd26f177fa70bd3147068c4df811bfe15f98e0dc62d02ea5fa5e0367"
+    },
+    "pdfium": {
+      "sha256": "0d6d51d183e792baede49feb4d8f767529858efedabfc384f416a20e6897515d"
+    }
+  },
+  "plugin_builds": {
+    "mupdfng": {},
+    "pdfium": {
+      "CMAKE_BUILD_TYPE": "Release",
+      "CMAKE_CXX_COMPILER": "/usr/sbin/clang++"
+    }
+  },
+  "cpu_model": "AMD EPYC 9V45 96-Core Processor",
+  "machine": "x86_64",
+  "pdfium_library_sha256": "340067b494c56e33cd99e952cb0f35e34b66e2bc5a92681b877ea3a54162c931",
+  "corpus_sha256": "3f7cbb69936a4067423beaffea2333fc7756f4288cd5a5f12cac647c7eedf862",
+  "configuration": {
+    "repeats": 30,
+    "pages": 20,
+    "width": 1200,
+    "seed": 1
+  },
+  "score": {
+    "n": 30,
+    "median": 0.8386585635979174,
+    "min": 0.8192629898027373,
+    "max": 0.8834898646203526,
+    "p95": 0.882015732906152,
+    "ci95": [
+      0.834167487315262,
+      0.8432633645570294
+    ]
+  },
+  "samples_file": "/__w/_temp/benchmark-run/samples.jsonl",
+  "documents": [
+    {
+      "id": "2609.00625v1",
+      "pages": 14,
+      "ratio_median": 0.9221183011829897,
+      "mupdf_median_ms": 1690.6524605,
+      "pdfium_median_ms": 1553.2991630000001
+    },
+    {
+      "id": "2609.09123v1",
+      "pages": 24,
+      "ratio_median": 0.9231098635153876,
+      "mupdf_median_ms": 1553.6939524999998,
+      "pdfium_median_ms": 1438.2067465
+    },
+    {
+      "id": "2610.26067v1",
+      "pages": 16,
+      "ratio_median": 0.7910591560072988,
+      "mupdf_median_ms": 1987.4410805,
+      "pdfium_median_ms": 1572.2819505
+    },
+    {
+      "id": "2312.00752v2",
+      "pages": 36,
+      "ratio_median": 0.7280564110871317,
+      "mupdf_median_ms": 363.0003445,
+      "pdfium_median_ms": 263.77862500000003
+    },
+    {
+      "id": "2307.03109v9",
+      "pages": 45,
+      "ratio_median": 0.8389223687597257,
+      "mupdf_median_ms": 324.5681555,
+      "pdfium_median_ms": 272.151092
+    }
+  ]
+}
